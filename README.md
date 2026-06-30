@@ -1,14 +1,8 @@
-# KeyPilot
+KeyPilot
 
-AI-powered platform.
+Enterprise Cryptography Management Platform
 
-## Project Structure
+Manage HSM, PKI, Cloud KMS and Kubernetes Certificates.
 
-```
-keypilot/
-├── backend/
-├── frontend/
-├── docker/
-├── docs/
-└── README.md
-```
+Current Status:
+🚧 MVP in development
